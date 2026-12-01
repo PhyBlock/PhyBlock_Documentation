@@ -1,7 +1,7 @@
-Evaluation Workflow
-===================
+PhyBlock 1.0 evaluation
+=======================
 
-This guide describes the process for evaluating vision-language models (VLMs) on the PhyBlock 3D block assembly benchmark.
+This guide describes how to evaluate vision-language models (VLMs) on the PhyBlock 1.0 3D block assembly benchmark.
 
 Dataset
 -------
@@ -55,26 +55,27 @@ Visualization Examples
 
 The following are sample visualizations of model-predicted assembly processes:
 
-.. image:: ../../Imgs/006.gif
+.. image:: ../../../Imgs/006.gif
    :width: 120px
-.. image:: ../../Imgs/007.gif
+.. image:: ../../../Imgs/007.gif
    :width: 120px
-.. image:: ../../Imgs/008.gif
+.. image:: ../../../Imgs/008.gif
    :width: 120px
-.. image:: ../../Imgs/018.gif
+.. image:: ../../../Imgs/018.gif
    :width: 120px
 
-.. image:: ../../Imgs/029.gif
+.. image:: ../../../Imgs/029.gif
    :width: 120px
-.. image:: ../../Imgs/110.gif
+.. image:: ../../../Imgs/110.gif
    :width: 120px
-.. image:: ../../Imgs/059.gif
+.. image:: ../../../Imgs/059.gif
    :width: 120px
-.. image:: ../../Imgs/089.gif
+.. image:: ../../../Imgs/089.gif
    :width: 120px
 
 .. note::
    Each animation demonstrates how a model constructs the target block structure step by step.
+
 ----
 
 For detailed API documentation and further customization, refer to the script docstrings and in-code comments.
